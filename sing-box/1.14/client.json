@@ -33,8 +33,8 @@
       {
         "type": "fakeip",
         "tag": "fake-ip",
-        "inet4_range": "198.18.0.1/16",
-        "inet6_range": "fc00::/18"
+        "inet4_range": "198.18.0.0/15",
+        "inet6_range": "2001:2::/48"
       }
     ],
     "rules": [
@@ -72,7 +72,7 @@
         "rewrite_ttl": 1
       }
     ],
-    "final": "ali-dns",
+    "final": "cf-dns",
     "strategy": "prefer_ipv4",
     "reverse_mapping": true
   },
@@ -429,7 +429,7 @@
     "final": "漏网之鱼",
     "auto_detect_interface": true,
     "default_domain_resolver": "ali-dns",
-    "default_http_client": "http_client"
+    "default_http_client": "http-client"
   },
   "experimental": {
     "cache_file": {
